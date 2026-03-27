@@ -1,0 +1,13 @@
+{
+  "name": "opencode-skills-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reusable OpenCode skills library starter",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "install:skills": "node ./scripts/install-skills.mjs",
+    "validate:skills": "node ./scripts/validate-skills.mjs",
+    "sync:antigravity": "node ./scripts/sync-antigravity-skills.mjs"
+  }
+}
