@@ -1,6 +1,6 @@
 # opencode-skills-kit
 
-Library starter untuk **OpenCode Agent Skills** (format resmi `SKILL.md`) — terinspirasi dari pola distribusi seperti antigravity-kit, tapi mengikuti aturan validasi OpenCode.
+Library starter untuk **OpenCode Agent Skills** (format resmi `SKILL.md`) dengan struktur yang clean dan siap pakai.
 
 ## Struktur
 
@@ -40,20 +40,6 @@ Atau manual:
 ```bash
 # dari root repo ini
 cp -r .opencode ../my-project/
-```
-
-## Sinkronisasi dari antigravity-kit
-
-Untuk menarik semua skill dari `vudovn/antigravity-kit/.agent/skills` lalu mengubahnya ke format OpenCode:
-
-```bash
-npm run sync:antigravity
-```
-
-Setelah itu validasi:
-
-```bash
-npm run validate:skills
 ```
 
 ## Load skill di OpenCode
